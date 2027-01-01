@@ -52,6 +52,7 @@ textarea:focus-visible {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 12px;
 }
 .brand {
   border: 0;
@@ -81,6 +82,7 @@ textarea:focus-visible {
   display: flex;
   align-items: center;
   gap: 18px;
+  flex: 0 0 auto;
 }
 .installButton {
   height: 34px;
@@ -104,6 +106,7 @@ textarea:focus-visible {
   display: flex;
   align-items: center;
   gap: 7px;
+  white-space: nowrap;
 }
 .welcome {
   padding: 82px 12px 48px;
@@ -864,9 +867,6 @@ footer svg {
   .brand {
     font-size: 16px;
   }
-  .private {
-    font-size: 10px;
-  }
   .welcome {
     padding: 55px 2px 35px;
   }
@@ -947,8 +947,13 @@ footer svg {
   }
 }
 @media (max-width: 370px) {
-  .private {
-    max-width: 110px;
+  .brand {
+    gap: 8px;
+    font-size: 15px;
+  }
+  .installButton {
+    padding: 0 8px;
+    font-size: 10px;
   }
   .welcome h1 {
     font-size: 42px;
