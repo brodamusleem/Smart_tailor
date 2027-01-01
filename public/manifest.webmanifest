@@ -1,0 +1,20 @@
+{
+  "id": "/",
+  "name": "Tailor Camera",
+  "short_name": "Tailor Camera",
+  "description": "Private, on-device measurements for your tailoring work.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f8f7f3",
+  "theme_color": "#f8f7f3",
+  "icons": [
+    {
+      "src": "/icons/tailor-camera.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
